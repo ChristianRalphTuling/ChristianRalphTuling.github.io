@@ -22,10 +22,10 @@ const SITE = {
   /* Contact form: make a free form at formspree.io and paste its address here
      (it looks like https://formspree.io/f/abcdwxyz). While this is empty, the
      Send button opens the visitor's email app with the message filled in. */
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xrpkpkvy',
   socials: [
-    { label: 'TikTok',    url: 'https://www.tiktok.com/@yourhandle' },
-    { label: 'Instagram', url: 'https://www.instagram.com/yourhandle' }
+    { label: 'TikTok',    url: 'https://www.tiktok.com/@gladget8' },
+    { label: 'Instagram', url: 'https://www.instagram.com/christianralph_va' }
   ]
 };
 
